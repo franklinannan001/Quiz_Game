@@ -1,7 +1,9 @@
+from csv import DictReader
+
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
     print("What topic do you want to cover?")
-    topics = ("General Knowledge", "History", "Geography", "Science", "Sports", "Music", "Movies", 
+    topics = ("General_Knowledge", "History", "Geography", "Science", "Sports", "Music", "Movies", 
               "Television", "Literature", "Art", "Food and Drink", "Animals", "Technology", "Politics", 
               "Religion", "Mythology", "Pop Culture", "Business", "Celebrities", "Comics and Anime", 
               "Video Games", "Cars", "Fashion", "Health and Body", "Crime and Law", "Space", "Nature", 
@@ -12,17 +14,28 @@ def main():
         n+=1
         print(f"    {n} {topic}")
 
-    t = input("Topic: ")
+    t = int(input("Topic: "))
 
     print("\nWhat's your preference?")
-    preferences = ("Multiple Choice", "True/False", "Fill In The Blank", "Matching", "Yes/No", "Single Choice")
+    preferences = ("Multiple_Choice", "True/False", "Fill In The Blank", "Matching", 
+                   "Yes/No")
 
     no = 0
     for preference in preferences:
         no+=1
         print(f"    {no} {preference}")
 
-    p = input("Number: ")
+    p = int(input("Preference: "))
+
+    with open(f"{topics[t-1]}_{preferences[p-1]}", "r") as file:
+        for line in DictReader(file):
+            print(line["Question"])
+            print(f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}")
+            answer = input("Answer: ")
+            if answer == line["Correct Answer"]:
+                print("Correct")
+            else:
+                print("Incorrect")
 
 
 if __name__ == "__main__":
