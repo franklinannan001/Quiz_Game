@@ -3,23 +3,33 @@ from csv import DictReader
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
     print("What topic do you want to explore?")
-    topic = get_topic()
-    print("\nWhat's your preference?")
-    preference = get_preference()
+    while True:
+        try:
+            topic = get_topic()
+        except ValueError:
+            ...
+        else:
+            break
 
-    if topic is not ValueError and preference is not ValueError:
-        if preference == "multiple_choice":
-            multiple_choice(topic, preference)
-        elif preference == "true/false":
-            true_false(topic, preference)
-        elif preference == "fill_in_the_blank":
-            fill_in_the_blank(topic, preference)
-        elif preference == "matching":
-            matching(topic, preference)
-        elif preference == "yes/no":
-            yes_no(topic, preference)
-    else:
-        print("Try again")
+    print("\nWhat's your preference?")
+    while True:
+        try:
+            preference = get_preference()
+        except ValueError:
+            ...
+        else:
+            break
+
+    if preference == "multiple_choice":
+        multiple_choice(topic, preference)
+    elif preference == "true/false":
+        true_false(topic, preference)
+    elif preference == "fill_in_the_blank":
+        fill_in_the_blank(topic, preference)
+    elif preference == "matching":
+        matching(topic, preference)
+    elif preference == "yes/no":
+        yes_no(topic, preference)
 
 
 def get_preference():
