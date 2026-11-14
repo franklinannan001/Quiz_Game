@@ -1,4 +1,5 @@
 from csv import DictReader
+import sys
 
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
@@ -8,6 +9,8 @@ def main():
             topic = get_topic()
         except ValueError:
             ...
+        except KeyboardInterrupt:
+            sys.exit("\nThank you for playing")
         else:
             break
 
@@ -17,18 +20,20 @@ def main():
             preference = get_preference()
         except ValueError:
             ...
+        except KeyboardInterrupt:
+            sys.exit("\nThank you for playing")
         else:
             break
 
     if preference == "multiple_choice":
         multiple_choice(topic, preference)
-    elif preference == "true/false":
+    elif preference == "true_false":
         true_false(topic, preference)
     elif preference == "fill_in_the_blank":
         fill_in_the_blank(topic, preference)
     elif preference == "matching":
         matching(topic, preference)
-    elif preference == "yes/no":
+    elif preference == "yes_no":
         yes_no(topic, preference)
 
 
@@ -47,7 +52,7 @@ def get_preference():
         raise ValueError("Check your input")
 
     if 0<p<=5:
-        return preferences[p-1].lower()
+        return preferences[p-1].lower().replace("/", "_")
     else:
         raise ValueError("Incorrect number")
 
