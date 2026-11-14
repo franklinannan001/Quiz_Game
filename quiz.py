@@ -3,7 +3,46 @@ from csv import DictReader
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
     print("What topic do you want to explore?")
+    topic = get_topic()
+    print("\nWhat's your preference?")
+    preference = get_preference()
 
+    if topic is not ValueError and preference is not ValueError:
+        if preference == "multiple_choice":
+            multiple_choice(topic, preference)
+        elif preference == "true/false":
+            true_false(topic, preference)
+        elif preference == "fill_in_the_blank":
+            fill_in_the_blank(topic, preference)
+        elif preference == "matching":
+            matching(topic, preference)
+        elif preference == "yes/no":
+            yes_no(topic, preference)
+    else:
+        print("Try again")
+
+
+def get_preference():
+    preferences = ("Multiple_Choice", "True/False", "Fill_In_The_Blank", "Matching", 
+                   "Yes/No")
+
+    n = 0
+    for preference in preferences:
+        n+=1
+        print(f"    {n}. {preference}")
+
+    try:
+        p = int(input("Preference: ").strip())
+    except ValueError:
+        raise ValueError("Check your input")
+
+    if 0<p<=5:
+        return preferences[p-1].lower()
+    else:
+        raise ValueError("Incorrect number")
+
+
+def get_topic():
     topics = ("General_Knowledge", "History", "Geography", "Science", "Sports", "Music", "Movies", 
               "Television", "Literature", "Art", "Food_and_Drink", "Animals", "Technology", "Politics", 
               "Religion", "Mythology", "Pop_Culture", "Business", "Celebrities", "Comics_and_Anime", 
@@ -18,36 +57,12 @@ def main():
     try:
         t = int(input("Topic: ").strip())
     except ValueError:
-        raise ValueError("Incorrect input")
-
-    print("\nWhat's your preference?")
-
-    preferences = ("Multiple_Choice", "True/False", "Fill_In_The_Blank", "Matching", 
-                   "Yes/No")
-
-    no = 0
-    for preference in preferences:
-        no+=1
-        print(f"    {no}. {preference}")
-
-    try:
-        p = int(input("Preference: ").strip())
-    except ValueError:
-        raise ValueError("Invalid input")
-
-    if 0<t<=30 and 0<p<=5:
-        if preferences[p-1] == "Multiple_Choice":
-            multiple_choice(topics[t-1], preferences[p-1])
-        elif preferences[p-1] == "True/False":
-            true_false(topics[t-1], preferences[p-1])
-        elif preferences[p-1] == "Fill_In_The_Blank":
-            fill_in_the_blank(topics[t-1], preferences[p-1])
-        elif preferences[p-1] == "Matching":
-            matching(topics[t-1], preferences[p-1])
-        elif preferences[p-1] == "Yes/No":
-            yes_no(topics[t-1], preferences[p-1])
-    else:
         raise ValueError("Check your input")
+
+    if 0<t<=30:
+        return topics[t-1].lower()
+    else:
+        raise ValueError("Incorrect number")
 
 
 def multiple_choice(a, b):
