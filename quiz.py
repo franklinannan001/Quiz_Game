@@ -12,7 +12,7 @@ def main():
         except ValueError:
             ...
         except KeyboardInterrupt:
-            sys.exit("\nThank you for playing")
+            sys.exit("\nSee you again soon")
         else:
             break
 
@@ -23,20 +23,102 @@ def main():
         except ValueError:
             ...
         except KeyboardInterrupt:
-            sys.exit("\nThank you for playing")
+            sys.exit("\nSee you again soon")
         else:
             break
 
-    if preference == "multiple_choice":
-        multiple_choice(topic, preference)
-    elif preference == "true_false":
-        true_false(topic, preference)
-    elif preference == "fill_in_the_blank":
-        fill_in_the_blank(topic, preference)
-    elif preference == "matching":
-        matching(topic, preference)
-    elif preference == "yes_no":
-        yes_no(topic, preference)
+    print("\nHow many questions do you want? [Max:100]")
+    while True:
+        try:
+            number = get_number()
+        except ValueError:
+            ...
+        except KeyboardInterrupt:
+            sys.exit("\nSee you again soon")
+        else:
+            break
+
+
+    score = 0
+    for n in range(f"{number}"):
+        if preference == "multiple_choice":
+            try:
+                quiz = multiple_choice(topic, preference)
+            except FileNotFoundError:
+                sys.exit("Please try again later")
+            except ValueError:
+                ...
+            except KeyboardInterrupt:
+                sys.exit("\nSee you again soon")
+            else:
+                if quiz is not False:
+                    score += 1
+                else:
+                    score = score
+        elif preference == "true_false":
+            try:
+                quiz = true_false(topic, preference)
+            except FileNotFoundError:
+                sys.exit("Please try again later")
+            except ValueError:
+                ...
+            except KeyboardInterrupt:
+                sys.exit("\nSee you again soon")
+            else:
+                if quiz is not False:
+                    score += 1
+                else:
+                    score = score
+        elif preference == "fill_in_the_blank":
+            try:
+                quiz = fill_in_the_blank(topic, preference)
+            except FileNotFoundError:
+                sys.exit("Please try again later")
+            except KeyboardInterrupt:
+                sys.exit("\nSee you again soon")
+            else:
+                if quiz is not False:
+                    score += 1
+                else:
+                    score = score
+        elif preference == "matching":
+            try:
+                quiz = matching(topic, preference)
+            except FileNotFoundError:
+                sys.exit("Please try again later")
+            except KeyboardInterrupt:
+                sys.exit("\nSee you again soon")
+            else:
+                if quiz is not False:
+                    score += 1
+                else:
+                    score = score
+        elif preference == "yes_no":
+            try:
+                quiz = yes_no(topic, preference)
+            except FileNotFoundError:
+                sys.exit("Please try again later")
+            except ValueError:
+                ...
+            except KeyboardInterrupt:
+                sys.exit("\nSee you again soon")
+            else:
+                if quiz is not False:
+                    score += 1
+                else:
+                    score = score
+
+
+def get_number():
+    try:
+        n = int(input("Number: ").strip())
+    except ValueError:
+        raise ValueError("Insert a number")
+
+    if 0<n<=100:
+        return n
+    else:
+        raise ValueError("Number not in range")
 
 
 def get_preference():
