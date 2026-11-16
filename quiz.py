@@ -40,7 +40,7 @@ def main():
 
 
     score = 0
-    for n in range(f"{number}"):
+    for n in range(number):
         if preference == "multiple_choice":
             try:
                 quiz = multiple_choice(topic, preference)
@@ -55,6 +55,7 @@ def main():
                     score += 1
                 else:
                     score = score
+
         elif preference == "true_false":
             try:
                 quiz = true_false(topic, preference)
@@ -69,6 +70,7 @@ def main():
                     score += 1
                 else:
                     score = score
+
         elif preference == "fill_in_the_blank":
             try:
                 quiz = fill_in_the_blank(topic, preference)
@@ -81,6 +83,7 @@ def main():
                     score += 1
                 else:
                     score = score
+
         elif preference == "matching":
             try:
                 quiz = matching(topic, preference)
@@ -93,6 +96,7 @@ def main():
                     score += 1
                 else:
                     score = score
+
         elif preference == "yes_no":
             try:
                 quiz = yes_no(topic, preference)
@@ -107,6 +111,24 @@ def main():
                     score += 1
                 else:
                     score = score
+
+    result = get_result(score, number)
+    print(f"Score: {score}/{number}")
+    print(f"Remarks: {result}")
+
+
+def get_result(score, total):
+    percentage = round(score/total * 100)
+    if percentage == 100:
+        return "Excellent work"
+    elif 80<=percentage<100:
+        return "Amazing work"
+    elif 60<=percentage<80:
+        return "Good work"
+    elif 50<=percentage<60:
+        return "Nice try"
+    else:
+        return "Try again"
 
 
 def get_number():
