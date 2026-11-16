@@ -1,5 +1,7 @@
 from csv import DictReader
 import sys
+import random
+import re
 
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
@@ -49,12 +51,12 @@ def get_preference():
     try:
         p = int(input("Preference: ").strip())
     except ValueError:
-        raise ValueError("Check your input")
+        raise ValueError("Insert a number")
 
     if 0<p<=5:
         return preferences[p-1].lower().replace("/", "_")
     else:
-        raise ValueError("Incorrect number")
+        raise ValueError("Number not in range")
 
 
 def get_topic():
@@ -72,69 +74,79 @@ def get_topic():
     try:
         t = int(input("Topic: ").strip())
     except ValueError:
-        raise ValueError("Check your input")
+        raise ValueError("Insert a number")
 
     if 0<t<=30:
         return topics[t-1].lower()
     else:
-        raise ValueError("Incorrect number")
+        raise ValueError("Number not in range")
 
 
 def multiple_choice(a, b):
     with open(f"{a}_{b}", "r") as file:
-        for line in DictReader(file):
-            print(line["Question"])
-            print(f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}")
-            answer = input("Answer: ").upper().strip()
+        line = random.choice(DictReader(file))
+        print(line["Question"])
+        print(f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}")
+        answer = input("Answer: ").upper().strip()
+        if re.search(r"^[A-D]$", answer):
             if answer == line["Correct Answer"]:
-                print("Correct")
+                return True
             else:
-                print("Incorrect")
+                return False
+        else:
+            raise ValueError("Insert a letter")
+    
 
 
 def true_false(a, b):
     with open(f"{a}_{b}", "r") as file:
-        for line in DictReader(file):
-            print(line["Question"])
-            answer = input("True/False: ").lower().strip()
+        line = random.choice(DictReader(file))
+        print(line["Question"])
+        answer = input("True/False: ").lower().strip()
+        if re.search(r"^(?:true|false)$", answer):
             if answer == line["Correct Answer"]:
-                print("Correct")
+                return True
             else:
-                print("Incorrect")
+                return False
+        else:
+            raise ValueError("Insert true/false")
 
 
 def fill_in_the_blank(a, b):
     with open(f"{a}_{b}", "r") as file:
-        for line in DictReader(file):
-            print(line["Question"])
-            answer = input("Blank: ").lower().strip()
-            if answer == line["Correct Answer"]:
-                print("Correct")
-            else:
-                print("Incorrect")
+        line = random.choice(DictReader(file))
+        print(line["Question"])
+        answer = input("Blank: ").lower().strip()
+        if answer == line["Correct Answer"]:
+            return True
+        else:
+            return False
 
 
 def matching(a, b):
     with open(f"{a}_{b}", "r") as file:
-        for line in DictReader(file):
-            print(line["Question"])
-            answer1 = input("Match 1: ").lower().strip()
-            answer2 = input("Match 2: ").lower().strip()
-            if answer1 == line["Correct Answer 1"] and answer2 == line["Correct Answer 2"]:
-                print("Correct")
-            else:
-                print("Incorrect")
+        line = random.choice(DictReader(file))
+        print(line["Question"])
+        answer1 = input("Match 1: ").lower().strip()
+        answer2 = input("Match 2: ").lower().strip()
+        if answer1 == line["Correct Answer 1"] and answer2 == line["Correct Answer 2"]:
+            return True
+        else:
+            return False
 
 
 def yes_no(a, b):
     with open(f"{a}_{b}", "r") as file:
-        for line in DictReader(file):
-            print(line["Question"])
-            answer = input("Yes/No: ").lower().strip()
+        line = random.choice(DictReader(file))
+        print(line["Question"])
+        answer = input("Yes/No: ").lower().strip()
+        if re.search(r"^(?:yes|no)$", answer):
             if answer == line["Correct Answer"]:
-                print("Correct")
+                return True
             else:
-                print("Incorrect")
+                return False
+        else:
+            raise ValueError("Insert yes/no")
 
 
 if __name__ == "__main__":
