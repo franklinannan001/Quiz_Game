@@ -3,6 +3,7 @@ import sys
 import random
 import re
 
+
 def main():
     print("\n=~=~=~=~=~TRIVIA QUIZ APP~=~=~=~=~=")
     print("What topic do you want to explore?")
@@ -37,7 +38,6 @@ def main():
             sys.exit("\nSee you again soon")
         else:
             break
-
 
     score = 0
     for n in range(number):
@@ -118,14 +118,14 @@ def main():
 
 
 def get_result(score, total):
-    percentage = round(score/total * 100)
+    percentage = round(score / total * 100)
     if percentage == 100:
         return "Excellent work"
-    elif 80<=percentage<100:
+    elif 80 <= percentage < 100:
         return "Amazing work"
-    elif 60<=percentage<80:
+    elif 60 <= percentage < 80:
         return "Good work"
-    elif 50<=percentage<60:
+    elif 50 <= percentage < 60:
         return "Nice try"
     else:
         return "Try again"
@@ -137,19 +137,24 @@ def get_number():
     except ValueError:
         raise ValueError("Insert a number")
 
-    if 0<n<=100:
+    if 0 < n <= 100:
         return n
     else:
         raise ValueError("Number not in range")
 
 
 def get_preference():
-    preferences = ("Multiple_Choice", "True/False", "Fill_In_The_Blank", "Matching", 
-                   "Yes/No")
+    preferences = (
+        "Multiple_Choice",
+        "True/False",
+        "Fill_In_The_Blank",
+        "Matching",
+        "Yes/No",
+    )
 
     n = 0
     for preference in preferences:
-        n+=1
+        n += 1
         print(f"    {n}. {preference}")
 
     try:
@@ -157,22 +162,49 @@ def get_preference():
     except ValueError:
         raise ValueError("Insert a number")
 
-    if 0<p<=5:
-        return preferences[p-1].lower().replace("/", "_")
+    if 0 < p <= 5:
+        return preferences[p - 1].lower().replace("/", "_")
     else:
         raise ValueError("Number not in range")
 
 
 def get_topic():
-    topics = ("General_Knowledge", "History", "Geography", "Science", "Sports", "Music", "Movies", 
-              "Television", "Literature", "Art", "Food_and_Drink", "Animals", "Technology", "Politics", 
-              "Religion", "Mythology", "Pop_Culture", "Business", "Celebrities", "Comics_and_Anime", 
-              "Video_Games", "Cars", "Fashion", "Health_and_Body", "Crime_and_Law", "Space", "Nature", 
-              "Inventors_and_Inventions", "Holidays", "Children")
-    
+    topics = (
+        "General_Knowledge",
+        "History",
+        "Geography",
+        "Science",
+        "Sports",
+        "Music",
+        "Movies",
+        "Television",
+        "Literature",
+        "Art",
+        "Food_and_Drink",
+        "Animals",
+        "Technology",
+        "Politics",
+        "Religion",
+        "Mythology",
+        "Pop_Culture",
+        "Business",
+        "Celebrities",
+        "Comics_and_Anime",
+        "Video_Games",
+        "Cars",
+        "Fashion",
+        "Health_and_Body",
+        "Crime_and_Law",
+        "Space",
+        "Nature",
+        "Inventors_and_Inventions",
+        "Holidays",
+        "Children",
+    )
+
     n = 0
     for topic in topics:
-        n+=1
+        n += 1
         print(f"    {n}. {topic}")
 
     try:
@@ -180,8 +212,8 @@ def get_topic():
     except ValueError:
         raise ValueError("Insert a number")
 
-    if 0<t<=30:
-        return topics[t-1].lower()
+    if 0 < t <= 30:
+        return topics[t - 1].lower()
     else:
         raise ValueError("Number not in range")
 
@@ -190,7 +222,9 @@ def multiple_choice(a, b):
     with open(f"{a}_{b}", "r") as file:
         line = random.choice(DictReader(file))
         print(line["Question"])
-        print(f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}")
+        print(
+            f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}"
+        )
         answer = input("Answer: ").upper().strip()
         if re.search(r"^[A-D]$", answer):
             if answer == line["Correct Answer"]:
@@ -199,7 +233,6 @@ def multiple_choice(a, b):
                 return False
         else:
             raise ValueError("Insert a letter")
-    
 
 
 def true_false(a, b):
