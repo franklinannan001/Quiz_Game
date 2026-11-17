@@ -10,8 +10,8 @@ def main():
     while True:
         try:
             topic = get_topic()
-        except ValueError:
-            ...
+        except ValueError as e:
+            print(f"Error: {e}")
         except KeyboardInterrupt:
             sys.exit("\nSee you again soon")
         else:
@@ -21,8 +21,8 @@ def main():
     while True:
         try:
             preference = get_preference()
-        except ValueError:
-            ...
+        except ValueError as e:
+            print(f"Error: {e}")
         except KeyboardInterrupt:
             sys.exit("\nSee you again soon")
         else:
@@ -32,8 +32,8 @@ def main():
     while True:
         try:
             number = get_number()
-        except ValueError:
-            ...
+        except ValueError as e:
+            print(f"Error: {e}")
         except KeyboardInterrupt:
             sys.exit("\nSee you again soon")
         else:
@@ -46,8 +46,8 @@ def main():
                 quiz = multiple_choice(topic, preference)
             except FileNotFoundError:
                 sys.exit("Please try again later")
-            except ValueError:
-                ...
+            except ValueError as e:
+                print(f"Error: {e}")
             except KeyboardInterrupt:
                 sys.exit("\nSee you again soon")
             else:
@@ -61,8 +61,8 @@ def main():
                 quiz = true_false(topic, preference)
             except FileNotFoundError:
                 sys.exit("Please try again later")
-            except ValueError:
-                ...
+            except ValueError as e:
+                print(f"Error: {e}")
             except KeyboardInterrupt:
                 sys.exit("\nSee you again soon")
             else:
@@ -102,8 +102,8 @@ def main():
                 quiz = yes_no(topic, preference)
             except FileNotFoundError:
                 sys.exit("Please try again later")
-            except ValueError:
-                ...
+            except ValueError as e:
+                print(f"Error: {e}")
             except KeyboardInterrupt:
                 sys.exit("\nSee you again soon")
             else:
