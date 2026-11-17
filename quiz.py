@@ -2,6 +2,7 @@ from csv import DictReader
 import sys
 import random
 import re
+from pathlib import Path
 
 
 def main():
@@ -217,9 +218,18 @@ def get_topic():
         raise ValueError("Number not in range")
 
 
+def file_route(a, b):
+    BASE_DIR = Path(__file__).resolve().parent
+    DATA_DIR = BASE_DIR/f"{b}"
+    return DATA_DIR/f"{a}_{b}.csv"
+
+
 def multiple_choice(a, b):
-    with open(f"{a}_{b}", "r") as file:
-        line = random.choice(DictReader(file))
+    with open(file_route(a, b), "r") as file:
+        lines = []
+        for l in DictReader(file):
+            lines.append(l)
+        line = random.choice(lines)
         print(line["Question"])
         print(
             f"A. {line["Option A"]}    B. {line["Option B"]}    C. {line["Option C"]}   D. {line["Option D"]}"
@@ -235,8 +245,11 @@ def multiple_choice(a, b):
 
 
 def true_false(a, b):
-    with open(f"{a}_{b}", "r") as file:
-        line = random.choice(DictReader(file))
+    with open(file_route(a, b), "r") as file:
+        lines = []
+        for l in DictReader(file):
+            lines.append(l)
+        line = random.choice(lines)
         print(line["Question"])
         answer = input("True/False: ").lower().strip()
         if re.search(r"^(?:true|false)$", answer):
@@ -249,8 +262,11 @@ def true_false(a, b):
 
 
 def fill_in_the_blank(a, b):
-    with open(f"{a}_{b}", "r") as file:
-        line = random.choice(DictReader(file))
+    with open(file_route(a, b), "r") as file:
+        lines = []
+        for l in DictReader(file):
+            lines.append(l)
+        line = random.choice(lines)
         print(line["Question"])
         answer = input("Blank: ").lower().strip()
         if answer == line["Correct Answer"]:
@@ -260,8 +276,11 @@ def fill_in_the_blank(a, b):
 
 
 def matching(a, b):
-    with open(f"{a}_{b}", "r") as file:
-        line = random.choice(DictReader(file))
+    with open(file_route(a, b), "r") as file:
+        lines = []
+        for l in DictReader(file):
+            lines.append(l)
+        line = random.choice(lines)
         print(line["Question"])
         answer1 = input("Match 1: ").lower().strip()
         answer2 = input("Match 2: ").lower().strip()
@@ -272,8 +291,11 @@ def matching(a, b):
 
 
 def yes_no(a, b):
-    with open(f"{a}_{b}", "r") as file:
-        line = random.choice(DictReader(file))
+    with open(file_route(a, b), "r") as file:
+        lines = []
+        for l in DictReader(file):
+            lines.append(l)
+        line = random.choice(lines)
         print(line["Question"])
         answer = input("Yes/No: ").lower().strip()
         if re.search(r"^(?:yes|no)$", answer):
