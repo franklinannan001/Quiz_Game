@@ -1,0 +1,102 @@
+Question,Correct Answer
+"The internet and the World Wide Web are exactly the same thing.",False
+"Tim Berners-Lee invented the World Wide Web.",True
+"The first iPhone was released in 2007.",True
+"Microsoft was founded by Bill Gates and Paul Allen.",True
+"Apple was founded in 1976.",True
+"Linux is an open-source operating system kernel.",True
+"Android is based on the Linux kernel.",True
+"HTML is a programming language.",False
+"Python is a programming language.",True
+"JavaScript is commonly used to create interactive web pages.",True
+"CSS is used to style web pages.",True
+"RAM is a type of permanent storage.",False
+"ROM generally retains its contents without power.",True
+"An SSD uses spinning magnetic disks.",False
+"USB stands for Universal Serial Bus.",True
+"Bluetooth is a wireless communication technology.",True
+"Wi-Fi requires a physical cable between connected devices.",False
+"GPS stands for Global Positioning System.",True
+"QR codes can store information that smartphones can scan.",True
+"An IP address identifies a device or network interface on a network.",True
+"HTTPS provides encrypted communication between a browser and a website.",True
+"HTTP stands for HyperText Transfer Protocol.",True
+"Cloud computing means storing and accessing computing resources over networks.",True
+"A firewall can help control network traffic.",True
+"A computer virus is a type of malware.",True
+"Phishing is a technique used to trick people into revealing sensitive information.",True
+"Two-factor authentication uses at least two different authentication factors.",True
+"A VPN always makes a person completely anonymous online.",False
+"Cookies can store information about website sessions.",True
+"Incognito mode prevents internet service providers from seeing browsing activity.",False
+"An algorithm is a set of instructions for solving a problem.",True
+"Artificial intelligence can be used for image recognition.",True
+"Machine learning is a branch of artificial intelligence.",True
+"Deep learning commonly uses artificial neural networks.",True
+"Chatbots can use natural language processing.",True
+"Blockchain technology is associated with cryptocurrencies.",True
+"Bitcoin was introduced in 2009.",True
+"Ethereum supports programmable smart contracts.",True
+"All cryptocurrencies are controlled by a single central bank.",False
+"An NFT is a type of non-fungible digital token.",True
+"An API allows different software systems to communicate.",True
+"Git is a version control system.",True
+"GitHub is a popular platform for hosting software projects.",True
+"SQL is used to manage and query relational databases.",True
+"MongoDB is a relational database management system.",False
+"Python was named after the snake.",False
+"Java and JavaScript are the same programming language.",False
+"C++ is an extension of the C programming language.",True
+"Java was originally developed by Sun Microsystems.",True
+"Microsoft Windows was first released in 1985.",True
+"macOS is developed by Apple.",True
+"ChromeOS is developed by Google.",True
+"Ubuntu is a Linux distribution.",True
+"Unix is an operating system family.",True
+"Supercomputers are designed to perform extremely complex calculations.",True
+"A terabyte is smaller than a gigabyte.",False
+"One byte contains eight bits.",True
+"A pixel is a basic unit of a digital image.",True
+"Resolution describes the number of pixels in an image or display.",True
+"OLED displays use organic light-emitting diodes.",True
+"LCD stands for Liquid Crystal Display.",True
+"4K resolution generally refers to approximately 4,000 horizontal pixels.",True
+"HDMI can carry both digital video and audio.",True
+"VGA is a digital-only display connection.",False
+"An Ethernet cable is commonly used for wired networking.",True
+"Fiber-optic cables transmit data using light.",True
+"5G is a generation of mobile network technology.",True
+"Bluetooth was named after a tenth-century Scandinavian king.",True
+"NASA developed the first commercially available smartphone.",False
+"The first commercially successful personal computer was released in the 1970s.",True
+"The IBM PC was introduced in 1981.",True
+"The Macintosh computer was introduced in 1984.",True
+"The first electronic general-purpose computer was ENIAC.",True
+"ENIAC was built during the Second World War.",True
+"Alan Turing is often considered a pioneer of computer science.",True
+"Ada Lovelace is often described as the first computer programmer.",True
+"Charles Babbage designed the Analytical Engine.",True
+"The abacus is an ancient calculating device.",True
+"A modem can modulate and demodulate signals.",True
+"A router forwards data between computer networks.",True
+"A server can provide resources or services to other computers.",True
+"A client is a device or program that requests services from a server.",True
+"Open-source software allows users to inspect its source code.",True
+"All open-source software is free of charge.",False
+"Malware can include ransomware.",True
+"Ransomware can encrypt files and demand payment.",True
+"A CAPTCHA is commonly used to distinguish humans from automated programs.",True
+"Spam refers to unwanted electronic messages.",True
+"JPEG is a common image file format.",True
+"PNG supports transparency.",True
+"MP3 is a digital audio format.",True
+"MP4 is commonly used as a multimedia container format.",True
+"PDF stands for Portable Document Format.",True
+"ASCII is a character encoding standard.",True
+"Unicode supports characters from many writing systems.",True
+"A compiler translates source code into another form, often machine code.",True
+"An interpreter can execute code without first compiling it into a standalone executable.",True
+"An operating system manages computer hardware and software resources.",True
+"A CPU is often described as the brain of a computer.",True
+"A GPU is primarily designed for graphics and parallel processing.",True
+"Quantum computers use qubits.",True

@@ -1,0 +1,101 @@
+Question,Correct Answer
+"William Shakespeare wrote Romeo and Juliet.",True
+"George Orwell wrote Animal Farm.",True
+"The Great Gatsby was written by Ernest Hemingway.",False
+"Jane Austen wrote Pride and Prejudice.",True
+"Frankenstein was written by Mary Shelley.",True
+"Dracula was written by Bram Stoker.",True
+"Leo Tolstoy wrote War and Peace.",True
+"Charles Dickens wrote Oliver Twist.",True
+"The Hobbit was written by J.R.R. Tolkien.",True
+"Don Quixote was written by Miguel de Cervantes.",True
+"Mark Twain wrote Moby-Dick.",False
+"Charlotte Brontë wrote Jane Eyre.",True
+"Emily Brontë wrote Wuthering Heights.",True
+"The Odyssey is traditionally attributed to Homer.",True
+"The Iliad tells the story of the Trojan War.",True
+"Victor Hugo wrote Les Misérables.",True
+"The Picture of Dorian Gray was written by Oscar Wilde.",True
+"F. Scott Fitzgerald wrote The Great Gatsby.",True
+"1984 is a novel by George Orwell.",True
+"Animal Farm is primarily about farm animals overthrowing their human owner.",True
+"Agatha Christie created the detective Hercule Poirot.",True
+"Sherlock Holmes was created by Arthur Conan Doyle.",True
+"The Catcher in the Rye was written by J.D. Salinger.",True
+"To Kill a Mockingbird was written by Harper Lee.",True
+"The Old Man and the Sea was written by John Steinbeck.",False
+"One Hundred Years of Solitude was written by Gabriel García Márquez.",True
+"The Divine Comedy was written by Dante Alighieri.",True
+"The Canterbury Tales was written by Geoffrey Chaucer.",True
+"Paradise Lost was written by John Milton.",True
+"The Jungle Book was written by Rudyard Kipling.",True
+"Treasure Island was written by Robert Louis Stevenson.",True
+"Little Women was written by Louisa May Alcott.",True
+"The Secret Garden was written by Frances Hodgson Burnett.",True
+"Peter Pan was created by J. M. Barrie.",True
+"Alice's Adventures in Wonderland was written by Lewis Carroll.",True
+"The Wind in the Willows was written by Kenneth Grahame.",True
+"The Chronicles of Narnia were written by C. S. Lewis.",True
+"The Hunger Games was written by Veronica Roth.",False
+"Harry Potter and the Philosopher's Stone was written by J. K. Rowling.",True
+"The Lord of the Rings trilogy features a character named Frodo Baggins.",True
+"The Fault in Our Stars was written by John Green.",True
+"Brave New World was written by Aldous Huxley.",True
+"Fahrenheit 451 was written by Ray Bradbury.",True
+"Slaughterhouse-Five was written by Kurt Vonnegut.",True
+"Catch-22 was written by Joseph Heller.",True
+"Beloved was written by Toni Morrison.",True
+"The Color Purple was written by Alice Walker.",True
+"Things Fall Apart was written by Chinua Achebe.",True
+"Midnight's Children was written by Salman Rushdie.",True
+"The God of Small Things was written by Arundhati Roy.",True
+"The Kite Runner was written by Khaled Hosseini.",True
+"Life of Pi was written by Yann Martel.",True
+"Never Let Me Go was written by Kazuo Ishiguro.",True
+"The Handmaid's Tale was written by Margaret Atwood.",True
+"The Road was written by Cormac McCarthy.",True
+"American Gods was written by Neil Gaiman.",True
+"Good Omens was co-written by Neil Gaiman and Terry Pratchett.",True
+"The Name of the Rose was written by Umberto Eco.",True
+"The Alchemist was written by Paulo Coelho.",True
+"Love in the Time of Cholera was written by Gabriel García Márquez.",True
+"The Brothers Karamazov was written by Fyodor Dostoevsky.",True
+"Crime and Punishment was written by Fyodor Dostoevsky.",True
+"Anna Karenina was written by Leo Tolstoy.",True
+"Madame Bovary was written by Gustave Flaubert.",True
+"The Stranger was written by Albert Camus.",True
+"Les Fleurs du mal was written by Charles Baudelaire.",True
+"The Metamorphosis was written by Franz Kafka.",True
+"The Trial was written by Franz Kafka.",True
+"Waiting for Godot was written by Samuel Beckett.",True
+"A Doll's House was written by Henrik Ibsen.",True
+"Death of a Salesman was written by Arthur Miller.",True
+"The Crucible was written by Arthur Miller.",True
+"Rosencrantz and Guildenstern Are Dead was written by Tom Stoppard.",True
+"The Little Prince was written by Antoine de Saint-Exupéry.",True
+"Pinocchio was written by Carlo Collodi.",True
+"Black Beauty was written by Anna Sewell.",True
+"Watership Down was written by Richard Adams.",True
+"Charlotte's Web was written by E. B. White.",True
+"Where the Wild Things Are was written by Maurice Sendak.",True
+"Green Eggs and Ham was written by Dr. Seuss.",True
+"The Cat in the Hat was written by Dr. Seuss.",True
+"Matilda was written by Roald Dahl.",True
+"Charlie and the Chocolate Factory was written by Roald Dahl.",True
+"The BFG was written by Roald Dahl.",True
+"Coraline was written by Neil Gaiman.",True
+"The Graveyard Book was written by Neil Gaiman.",True
+"Percy Jackson and the Lightning Thief was written by Rick Riordan.",True
+"The Maze Runner was written by James Dashner.",True
+"Divergent was written by Suzanne Collins.",False
+"The Book Thief was written by Markus Zusak.",True
+"Wonder was written by R. J. Palacio.",True
+"Anne of Green Gables was written by L. M. Montgomery.",True
+"Rebecca was written by Daphne du Maurier.",True
+"Rebecca is narrated by a character whose first name is revealed.",False
+"The Maltese Falcon was written by Dashiell Hammett.",True
+"The Big Sleep was written by Raymond Chandler.",True
+"Neuromancer was written by William Gibson.",True
+"Dune was written by Frank Herbert.",True
+"Foundation was written by Isaac Asimov.",True
+"Do Androids Dream of Electric Sheep? was written by Philip K. Dick.",True

@@ -1,0 +1,103 @@
+Question,Correct Answer
+"Toyota is a Japanese automobile manufacturer.",True
+"Ferrari is an Italian car brand.",True
+"BMW stands for Bayerische Motoren Werke.",True
+"Mercedes-Benz is headquartered in Japan.",False
+"Ford was founded by Henry Ford.",True
+"Lamborghini is famous for producing sports cars.",True
+"Volvo originated in Sweden.",True
+"Tesla primarily manufactures motorcycles.",False
+"Volkswagen means people's car in German.",True
+"Porsche is a British automobile brand.",False
+"Chevrolet is an American automobile brand.",True
+"Hyundai is headquartered in South Korea.",True
+"Bugatti is famous for high-performance luxury cars.",True
+"Rolls-Royce originated in Italy.",False
+"Jeep is known for producing off-road vehicles.",True
+"Subaru is a Japanese car manufacturer.",True
+"Audi is part of the Volkswagen Group.",True
+"Mazda is headquartered in France.",False
+"Nissan produces the GT-R sports car.",True
+"Jaguar is a British luxury car brand.",True
+"Koenigsegg is a Swedish automobile manufacturer.",True
+"Fiat originated in Italy.",True
+"Cadillac is a luxury car brand from the United States.",True
+"Mitsubishi is a South Korean car manufacturer.",False
+"Land Rover is associated with off-road vehicles.",True
+"McLaren is famous for supercars and racing.",True
+"Peugeot is a French automobile brand.",True
+"Renault is headquartered in Germany.",False
+"Ferrari's famous prancing horse is its logo.",True
+"Toyota produces the Corolla.",True
+"Honda manufactures the Civic.",True
+"Ford produces the Mustang.",True
+"Chevrolet produces the Corvette.",True
+"Volkswagen produces the Golf.",True
+"BMW produces the 3 Series.",True
+"Mercedes-Benz produces the S-Class.",True
+"Tesla produces the Model S.",True
+"Subaru is known for boxer engines.",True
+"Jeep produces the Wrangler.",True
+"Lamborghini produces the Aventador.",True
+"Bugatti produces the Chiron.",True
+"Rolls-Royce produces the Phantom.",True
+"Porsche produces the 911.",True
+"Nissan produces the Leaf electric car.",True
+"Hyundai produces the Elantra.",True
+"Kia is a Japanese automobile manufacturer.",False
+"Volvo is known for its safety innovations.",True
+"Saab was originally a Swedish aerospace company.",True
+"Ferrari was founded in 1939.",True
+"Ford introduced the Model T in 1908.",True
+"The first mass-produced Toyota Prius was a hybrid vehicle.",True
+"Tesla was named after Nikola Tesla.",True
+"Chevrolet is part of General Motors.",True
+"Buick is an American automobile brand.",True
+"Acura is the luxury division of Honda.",True
+"Lexus is the luxury division of Toyota.",True
+"Infiniti is associated with Nissan.",True
+"Genesis is the luxury vehicle brand of Hyundai Motor Group.",True
+"Mini originated as a British car brand.",True
+"Skoda is headquartered in the Czech Republic.",True
+"Seat is a Spanish automobile brand.",True
+"Alfa Romeo originated in Italy.",True
+"Maserati is an Italian luxury car manufacturer.",True
+"Pagani is an Italian supercar manufacturer.",True
+"Rimac is a Croatian electric hypercar manufacturer.",True
+"Polestar is associated with electric vehicles.",True
+"BYD is a Chinese automobile manufacturer.",True
+"Geely is a Japanese car manufacturer.",False
+"Chery is a Chinese automobile brand.",True
+"Tata Motors is an Indian automobile manufacturer.",True
+"Mahindra is an Indian automotive company.",True
+"Proton is a Malaysian car manufacturer.",True
+"Perodua is a Malaysian automobile manufacturer.",True
+"Isuzu is known for manufacturing trucks and diesel engines.",True
+"Kenworth is an American truck manufacturer.",True
+"Scania is a Swedish commercial vehicle manufacturer.",True
+"MAN is a German commercial vehicle manufacturer.",True
+"DAF is a Dutch truck manufacturer.",True
+"Peterbilt is an American truck brand.",True
+"Freightliner is associated with commercial trucks.",True
+"Harley-Davidson primarily manufactures passenger cars.",False
+"Yamaha manufactures motorcycles.",True
+"Kawasaki manufactures motorcycles.",True
+"Ducati is an Italian motorcycle brand.",True
+"BMW manufactures motorcycles as well as cars.",True
+"Royal Enfield originated in the United Kingdom.",True
+"Vespa is known for its scooters.",True
+"Bugatti was founded by Ettore Bugatti.",True
+"Enzo Ferrari founded Ferrari.",True
+"Henry Ford invented the automobile.",False
+"Mercedes-Benz is associated with the invention of the modern automobile.",True
+"The first practical gasoline-powered automobile is associated with Karl Benz.",True
+"An SUV is a type of vehicle designed for utility and passenger use.",True
+"ABS stands for Anti-lock Braking System.",True
+"An electric vehicle requires gasoline to operate its electric motor.",False
+"Hybrid vehicles combine more than one power source.",True
+"Diesel engines use spark plugs to ignite fuel in the same way as gasoline engines.",False
+"Formula One cars are designed primarily for public roads.",False
+"Airbags are designed to reduce injury during collisions.",True
+"An odometer measures the distance a vehicle has traveled.",True
+"A tachometer measures engine rotational speed.",True
+"An alternator helps charge a car's battery.",True
