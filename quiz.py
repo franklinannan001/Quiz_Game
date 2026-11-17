@@ -112,9 +112,8 @@ def main():
                 else:
                     score = score
 
-    result = get_result(score, number)
     print(f"Score: {score}/{number}")
-    print(f"Remarks: {result}")
+    print(f"Remarks: {get_result(score, number)}")
 
 
 def get_result(score, total):
@@ -128,14 +127,14 @@ def get_result(score, total):
     elif 50 <= percentage < 60:
         return "Nice try"
     else:
-        return "Try again"
+        return "You can do better"
 
 
 def get_number():
     try:
         n = int(input("Number: ").strip())
     except ValueError:
-        raise ValueError("Insert a number")
+        raise ValueError("Please insert a number")
 
     if 0 < n <= 100:
         return n
@@ -160,7 +159,7 @@ def get_preference():
     try:
         p = int(input("Preference: ").strip())
     except ValueError:
-        raise ValueError("Insert a number")
+        raise ValueError("Please insert a number")
 
     if 0 < p <= 5:
         return preferences[p - 1].lower().replace("/", "_")
@@ -210,7 +209,7 @@ def get_topic():
     try:
         t = int(input("Topic: ").strip())
     except ValueError:
-        raise ValueError("Insert a number")
+        raise ValueError("Please insert a number")
 
     if 0 < t <= 30:
         return topics[t - 1].lower()
@@ -232,7 +231,7 @@ def multiple_choice(a, b):
             else:
                 return False
         else:
-            raise ValueError("Insert a letter")
+            raise ValueError("Please insert a letter")
 
 
 def true_false(a, b):
@@ -246,7 +245,7 @@ def true_false(a, b):
             else:
                 return False
         else:
-            raise ValueError("Insert true/false")
+            raise ValueError("Please insert true/false")
 
 
 def fill_in_the_blank(a, b):
@@ -283,7 +282,7 @@ def yes_no(a, b):
             else:
                 return False
         else:
-            raise ValueError("Insert yes/no")
+            raise ValueError("Please insert yes/no")
 
 
 if __name__ == "__main__":
