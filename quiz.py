@@ -29,7 +29,7 @@ def main():
         else:
             break
 
-    print("\nHow many questions do you want? [Max:100]")
+    print("\nHow many questions do you want? [Max:50]")
     while True:
         try:
             number = get_number()
@@ -124,7 +124,7 @@ def get_number():
     except ValueError:
         raise ValueError("Please insert a number")
 
-    if 0 < n <= 100:
+    if 0 < n <= 50:
         return n
     else:
         raise ValueError("Number not in range")
