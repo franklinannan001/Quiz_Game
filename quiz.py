@@ -100,7 +100,7 @@ def main():
                 else:
                     score = score
 
-    print(f"Score: {score}/{number}")
+    print(f"\nScore: {score}/{number}")
     print(f"Remarks: {get_result(score, number)}")
 
 
