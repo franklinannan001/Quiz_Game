@@ -85,19 +85,6 @@ def main():
                 else:
                     score = score
 
-        elif preference == "matching":
-            try:
-                quiz = matching(topic, preference)
-            except FileNotFoundError:
-                sys.exit("Please try again later")
-            except KeyboardInterrupt:
-                sys.exit("\nSee you again soon")
-            else:
-                if quiz is not False:
-                    score += 1
-                else:
-                    score = score
-
         elif preference == "yes_no":
             try:
                 quiz = yes_no(topic, preference)
@@ -148,7 +135,6 @@ def get_preference():
         "Multiple_Choice",
         "True/False",
         "Fill_In_The_Blank",
-        "Matching",
         "Yes/No",
     )
 
@@ -162,7 +148,7 @@ def get_preference():
     except ValueError:
         raise ValueError("Please insert a number")
 
-    if 0 < p <= 5:
+    if 0 < p <= 4:
         return preferences[p - 1].lower().replace("/", "_")
     else:
         raise ValueError("Number not in range")
@@ -270,21 +256,6 @@ def fill_in_the_blank(a, b):
         print(line["Question"])
         answer = input("Blank: ").lower().strip()
         if answer == line["Correct Answer"]:
-            return True
-        else:
-            return False
-
-
-def matching(a, b):
-    with open(file_route(a, b), "r") as file:
-        lines = []
-        for l in DictReader(file):
-            lines.append(l)
-        line = random.choice(lines)
-        print(line["Question"])
-        answer1 = input("Match 1: ").lower().strip()
-        answer2 = input("Match 2: ").lower().strip()
-        if answer1 == line["Correct Answer 1"] and answer2 == line["Correct Answer 2"]:
             return True
         else:
             return False
